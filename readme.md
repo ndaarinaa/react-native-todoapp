@@ -1,6 +1,6 @@
 # 🌸 TodoApp
 
-Aplikasi To-Do List sederhana dengan React Native dan Expo. TodoApp membantu mencatat aktivitas harian dalam tampilan pastel yang ceria, dengan navigasi yang mudah dan penyimpanan lokal.
+Aplikasi daftar tugas harian berbasis React Native dan Expo. TodoApp memakai tampilan pastel yang ceria dan menyimpan daftar tugas di perangkat.
 
 ## ✨ Fitur
 
@@ -10,26 +10,27 @@ Aplikasi To-Do List sederhana dengan React Native dan Expo. TodoApp membantu men
 - Filter tugas: Semua, Belum, dan Selesai.
 - **Selesai** menampilkan tugas yang telah dituntaskan dan menyediakan opsi hapus semua dengan konfirmasi.
 - **Profil** berisi statistik tugas dan lencana pencapaian.
-- Data disimpan secara lokal menggunakan AsyncStorage dan tetap tersedia setelah aplikasi ditutup.
-- Animasi kartu dan progress menggunakan Animated bawaan React Native.
+- Data tugas disimpan secara lokal menggunakan AsyncStorage, sehingga tetap tersedia setelah aplikasi ditutup.
+- Animasi kartu, centang, dan progress menggunakan Animated bawaan React Native.
 
 ## 🧰 Teknologi
 
-- React Native 0.88
-- Expo SDK 58
-- React 19
-- AsyncStorage
+- Expo SDK `~58.1.3`
+- React Native `0.88.2`
+- React `19.3.0`
+- AsyncStorage `2.2.0`
+- JavaScript; seluruh antarmuka dan logika aplikasi berada di `App.js`
 
 ## 🚀 Menjalankan aplikasi
 
-Pastikan Node.js dan npm sudah terpasang, lalu jalankan dari folder proyek:
+Pastikan Node.js dan npm sudah terpasang. Dari folder proyek, pasang dependency dan jalankan Expo:
 
 ```bash
 npm install
 npx expo start
 ```
 
-Setelah Metro Bundler terbuka, pindai kode QR dengan Expo Go atau pilih emulator yang tersedia.
+Setelah Metro Bundler terbuka, pindai kode QR menggunakan Expo Go yang mendukung SDK proyek, atau jalankan pada emulator/simulator yang tersedia.
 
 Perintah lain yang tersedia:
 
@@ -43,13 +44,14 @@ npm run web
 
 ```text
 TodoApp/
-├── App.js          # Antarmuka dan logika aplikasi
-├── app.json        # Konfigurasi Expo
-├── index.js        # Titik masuk aplikasi
-├── package.json    # Dependensi dan perintah npm
-└── assets/         # Ikon dan aset visual
+├── App.js           # Antarmuka dan logika aplikasi
+├── app.json         # Konfigurasi Expo
+├── index.js         # Mendaftarkan komponen App ke Expo
+├── package.json     # Dependensi dan perintah npm
+├── package-lock.json
+└── assets/          # Ikon dan aset visual
 ```
 
 ## 💾 Penyimpanan
 
-Daftar tugas disimpan di perangkat dengan AsyncStorage menggunakan kunci `daftar-tugas`. Tugas lama yang belum memiliki kategori akan ditampilkan sebagai kategori **Pribadi**.
+Daftar tugas disimpan di perangkat dengan AsyncStorage menggunakan kunci `daftar-tugas`. Tugas lama yang belum memiliki kategori akan ditampilkan sebagai kategori **Pribadi**. Penyimpanan ini bersifat lokal pada perangkat dan tidak menyinkronkan data ke cloud.

@@ -2,6 +2,12 @@
 
 Aplikasi daftar tugas harian berbasis React Native dan Expo. TodoApp memakai tampilan pastel yang ceria dan menyimpan daftar tugas di perangkat.
 
+## 📱 Pratinjau aplikasi
+
+![Screenshot halaman Beranda TodoApp](assets/WhatsApp%20Image%202026-12-15%20at%2009.09.17.jpeg)
+
+Screenshot menampilkan halaman **Beranda** TodoApp: sapaan pagi dengan maskot kelinci, progress misi harian, pesan penyemangat, ajakan menambah tugas, serta menu navigasi di bagian bawah.
+
 ## ✨ Fitur
 
 - **Beranda** dengan sapaan sesuai waktu, maskot, progress tugas, dan kalimat penyemangat.
